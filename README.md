@@ -32,6 +32,20 @@ number??         integer 1,696,500,000, 1.7 billion
 One file, standard library only, Python 3.10+. Offline. Read-only. It never
 runs the receipts; it only prints them.
 
+## A taste
+
+```
+$ huh '0 */4 * * 1-5'
+cron             At minute 0 every 4 hours on Monday through Friday; next Tue 12:00
+                 fields: minute hour day-of-month month day-of-week  =  0  */4  *  *  1-5
+                 next: Tue 2026-10-06 12:00 EDT  (in 2h 00m)
+                 next: Tue 2026-10-06 16:00 EDT  (in 6h 00m)
+                 next: Tue 2026-10-06 20:00 EDT  (in 10h 00m)
+                 first run in UTC: Tue 2026-10-06 16:00 UTC
+```
+
+More worked examples are under [What it reads](#what-it-reads).
+
 ## Install
 
 ```sh
